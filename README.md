@@ -448,7 +448,7 @@ Gives you enough free time to view all Connect events in a single playthrough. <
 
 ### Trails Beyond the Horizon *(Kai no Kiseki -Farewell, O Zemuria-)*
 
-- [Vanilla Plus Improved Graphics](https://www.nexusmods.com/thelegendofheroestrailsbeyondthehorizon/mods/36) <br>
+- [Falcom Engine Plus](https://www.nexusmods.com/thelegendofheroestrailsbeyondthehorizon/mods/36) <br>
 
 Improves various graphical effects through shader modifications. <br>
 
@@ -472,7 +472,7 @@ Fully replaces the English script with the one from the original Trails in the S
 
 <br>
 
-- [Vanilla Plus Improved Graphics](https://www.nexusmods.com/trailsintheskyfirstchapter/mods/65) <br>
+- [Falcom Engine Plus](https://www.nexusmods.com/trailsintheskyfirstchapter/mods/65) <br>
 
 Improves various graphical effects through shader modifications. <br>
 
