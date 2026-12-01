@@ -482,6 +482,18 @@ Improves various graphical effects through shader modifications. <br>
 
 <br>
 
+### Trails in the Sky 2nd Chapter *(Sora no Kiseki the 2nd)*
+
+- [Falcom Engine Plus](https://www.nexusmods.com/trailsintheskysecondchapter/mods/15) <br>
+
+Improves various graphical effects through shader modifications. <br>
+
+<br>
+
+- [Various mods on Nexus](https://www.nexusmods.com/games/trailsintheskysecondchapter) <br>
+
+<br>
+
 <br>
 <br>
 <br>
