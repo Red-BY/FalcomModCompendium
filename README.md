@@ -316,8 +316,9 @@ Patches the Cold Steel games to fix numerous bugs and script issues, removes the
 
 - [Basically Extra Social Time (B.E.S.T.)](https://github.com/TheShufflingFool/Basically-Extra-Social-Time) <br>
 
-Modifies the amount of bonding points available to ensure that you can view all bonding events on your first playthrough. <br>
+Increases the number of available bonding points so you can view all bonding events on your first playthrough. <br>
 (Normally, this feature is only available in New Game+.) <br>
+Also includes extra features. See the mod page for the full feature set. <br>
 
 <br>
 
@@ -354,8 +355,9 @@ Patches the Cold Steel games to fix numerous bugs and script issues, removes the
 
 - [Basically Extra Social Time (B.E.S.T.)](https://github.com/TheShufflingFool/Basically-Extra-Social-Time) <br>
 
-Modifies the amount of bonding points available to ensure that you can view all bonding events on your first playthrough. <br>
+Increases the number of available bonding points so you can view all bonding events on your first playthrough. <br>
 (Normally, this feature is only available in New Game+.) <br>
+Also includes extra features. See the mod page for the full feature set. <br>
 
 <br>
 
@@ -391,6 +393,14 @@ Patches the Cold Steel games to fix numerous bugs and script issues, removes the
 
 <br>
 
+- [Basically Extra Social Time (B.E.S.T.)](https://github.com/TheShufflingFool/Basically-Extra-Social-Time) <br>
+
+Increases the number of available bonding points so you can view all bonding events on your first playthrough. <br>
+(Normally, this feature is only available in New Game+.) <br>
+Also includes extra features. See the mod page for the full feature set. <br>
+
+<br>
+
 - [Difficulty Mod](https://www.reddit.com/r/Falcom/comments/gu5no5/trails_of_cold_steel_3_difficulty_mod_v_10_release/) <br>
 
 Extensively rebalances the game's difficulty; designed to be played on Nightmare. <br>
@@ -401,6 +411,14 @@ Extensively rebalances the game's difficulty; designed to be played on Nightmare
 - [SenPatcher](https://github.com/AdmiralCurtiss/SenPatcher) <br>
 
 Patches the Cold Steel games to fix numerous bugs and script issues, removes the forced animation skip in Turbo mode, and adds many other improvements. Fully customizable, so you can install only the features you want. See the mod page for the full feature set. <br>
+
+<br>
+
+- [Basically Extra Social Time (B.E.S.T.)](https://github.com/TheShufflingFool/Basically-Extra-Social-Time) <br>
+
+Increases the number of available bonding points so you can view all bonding events on your first playthrough. <br>
+(Normally, this feature is only available in New Game+.) <br>
+Also includes extra features. See the mod page for the full feature set. <br>
 
 <br>
 
